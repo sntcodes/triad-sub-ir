@@ -1,5 +1,5 @@
 # triad-sub-ir
-Infrared [IR] codes captured using a Broadlink RM4 Pro for Traid SUBAMP DSP physical remote for the InRoom Silver DSP with back plate amp // OmniSub // RackAmp DSP
+Infrared [IR] codes captured using a Broadlink RM4 Pro for Traid SUBAMP DSP physical remote for the InRoom Silver DSP Subwoofer with back plate amp // OmniSub // RackAmp DSP
 
 Note on Format: These are in Broadlink Base64 format. They will work directly with any Broadlink RM device (RM3, RM4, etc.) via Home Assistant or the Broadlink app. If you need Pronto Hex I recommend the pasthev/sensus git to transform these strings.
 
