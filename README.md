@@ -1,8 +1,9 @@
 # triad-sub-ir
 Infrared [IR] codes captured using a Broadlink RM4 Pro for Traid SUBAMP DSP physical remote for the InRoom Silver DSP Subwoofer with back plate amp // OmniSub // RackAmp DSP
 
-Note on Format: These are in Broadlink Base64 format. They will work directly with any Broadlink RM device (RM3, RM4, etc.) via Home Assistant or the Broadlink app. If you need Pronto Hex I recommend the pasthev/sensus git to transform these strings.
+<img width="1500" height="1500" alt="IMG_9037" src="https://github.com/user-attachments/assets/bc91681e-1032-4248-9d71-dec276a3a6a9" />
 
+Note on Format: These are in Broadlink Base64 format. They will work directly with any Broadlink RM device (RM3, RM4, etc.) via Home Assistant or the Broadlink app. If you need Pronto Hex I recommend the pasthev/sensus git to transform these strings.
 
 **Power & Volume**
 
@@ -64,4 +65,4 @@ Right:
 JgBQAAABIJERNhISExESExIREjcRExETETcSNhISEjYSNhEUEDcRNxITEDgREhITETYSExIREhMRNxETETcSNhISEjcRNhI2EgAE/wABIUgRAA0F
 
 
-Hopefully this helps anyone who has lost their remote or is trying to integrate their Triad sub into a smart home system! This would have saved me $60 lol
+Hopefully this helps anyone who has lost their remote or is trying to integrate their Triad sub into a smart home system! This would have saved me $60- I think I may have purchased the last one online too.
