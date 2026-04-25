@@ -4,8 +4,7 @@ Infrared [IR] codes captured using a Broadlink RM4 Pro for Traid SUBAMP DSP phys
 Note on Format: These are in Broadlink Base64 format. They will work directly with any Broadlink RM device (RM3, RM4, etc.) via Home Assistant or the Broadlink app. If you need Pronto Hex I recommend the pasthev/sensus git to transform these strings.
 
 
-**Power & Volume
-**
+**Power & Volume**
 
 Power ON:
 JgBQAAABH5ESNhISEhISEhISEjcREhISETcSOBATETcRNhITEjYRNxE3ETcRFBATEhMQFBESEhISEhISEzYRNxE2EjcRNxE3EgAE/wABIEkRAA0F
@@ -23,8 +22,7 @@ Mute:
 JgBQAAABIJASNxESEhMQFBETETYSEhMREjYTNhETETcRNxETETcRNhM2EjYRNxI3ERISExESEhMREhITERITEhE2EjcRNxE3EgAE/wABIEgSAA0F
 
 
-**DSP Presets (The second row had different responses on my dsp screen than what the remote botton says)
-**
+**DSP Presets (The second row had different responses on my dsp screen than what the remote botton says)**
 
 Reference // Flat:
 JgBQAAABIJASNxESEhIRExISEjcREhISETcSNxETETcRNxETEjYRNxETERQQNxETEhETEhISEhIROBA4EBQRNhI2EzYRNxA3EgAFAAABH0kRAA0F
@@ -45,8 +43,7 @@ Custom 2 (Remote Input) // Party (Silver InRoom Output):
 JgBQAAABIJERNxESExESExIREzYRExETETcSNhISEjYSNhITETYRNxITEDgRExE2ExESExESExIQOBETETcSEhE3EjYSNhI2EQAFAAABIEkRAA0F
 
 
-**Menu Navigation
-**
+**Menu Navigation**
 
 Select/Enter:
 JgBQAAABH5ESNxETERISEhISEzYREhMSEDgRNxETEjcQNxETEjYSNhI3EBMSExAUETcRExETERISExE3ETYSNxETETgQNxE3EgAE/wABIUgRAA0F
